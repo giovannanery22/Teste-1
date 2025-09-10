@@ -1,0 +1,4 @@
+.btn:hover {
+    transform: rotate(360deg);
+    transition: 2s;
+}
